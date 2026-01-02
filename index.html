@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaiseSmart | GitHub Student Developer Pack Tutorial</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --rathinam-purple: #A1278B;
+            --rathinam-yellow: #FFFF00;
+            --rathinam-dark: #122B40;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-rathinam {
+            background-color: var(--rathinam-purple);
+        }
+
+        .text-rathinam {
+            color: var(--rathinam-purple);
+        }
+
+        .border-rathinam {
+            border-color: var(--rathinam-purple);
+        }
+
+        .text-lg-plus {
+            font-size: 1.125rem;
+            /* 18px */
+            line-height: 1.75rem;
+            /* 28px */
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(var(--rathinam-purple) 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+
+        /* Professional Alert Boxes */
+        .info-box {
+            border-left: 4px solid #3b82f6;
+            background-color: #eff6ff;
+        }
+
+        .warning-box {
+            border-left: 4px solid #f59e0b;
+            background-color: #fef3c7;
+        }
+
+        .error-box {
+            border-left: 4px solid #ef4444;
+            background-color: #fee2e2;
+        }
+
+        .success-box {
+            border-left: 4px solid #10b981;
+            background-color: #ecfdf5;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md border-b-4 border-yellow-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-3">
+                    <img src="RSmart_Black.png" alt="RSmart Logo" class="h-12 w-auto object-contain">
+                </div>
+                <div class="hidden md:flex space-x-8 font-bold text-sm uppercase tracking-wider text-gray-600">
+                    <a href="#prep" class="hover:text-rathinam">01. Prep</a>
+                    <a href="#security" class="hover:text-rathinam">02. Security</a>
+                    <a href="#application" class="hover:text-rathinam">03. Application</a>
+                    <a href="#verify" class="hover:text-rathinam">04. Verify</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-16 bg-white border-b relative overflow-hidden">
+        <div class="absolute inset-0 bg-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <span
+                class="inline-block px-4 py-1 bg-purple-100 text-rathinam rounded-full text-sm font-bold mb-4 uppercase tracking-widest">Compete
+                Visual Walkthrough</span>
+            <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">How to Claim the GitHub <br><span
+                    class="text-rathinam">Student Developer Pack</span></h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">A detailed, step-by-step guide tailored for Rathinam
+                College students.</p>
+        </div>
+    </header>
+
+    <!-- Content Sections -->
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-24">
+
+        <!-- Step 01 -->
+        <div id="prep" class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    01</div>
+                <h2 class="text-3xl font-bold text-gray-900">Start at GitHub Education</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 123238.png" class="w-full rounded-xl"
+                        alt="GitHub Education Homepage">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-globe text-rathinam mt-1.5 mr-3"></i><span><strong>Visit Website:</strong>
+                                Open a new browser tab and navigate to <a href="https://education.github.com"
+                                    target="_blank"
+                                    class="text-blue-600 underline font-semibold">education.github.com</a>.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-mouse-pointer text-rathinam mt-1.5 mr-3"></i><span><strong>Locate
+                                    Button:</strong> Find the large, central button simply labeled <strong>"Sign up for
+                                    Student Developer Pack"</strong>.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-share text-rathinam mt-1.5 mr-3"></i><span><strong>Action:</strong> Click
+                                this button to begin the enrollment process.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 02 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    02</div>
+                <h2 class="text-3xl font-bold text-gray-900">Review Requirements</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 123257.png" class="w-full rounded-xl"
+                        alt="Program Info">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-info-circle text-rathinam mt-1.5 mr-3"></i><span><strong>Read
+                                    Criteria:</strong> This page outlines the eligibility rules. You must be currently
+                                enrolled in a degree-granting program.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-id-card text-rathinam mt-1.5 mr-3"></i><span><strong>Prepare ID:</strong>
+                                Ensure you have your physical <strong>Rathinam College ID card</strong> with you. It
+                                must have a clearly visible validity date.</span></li>
+                    </ul>
+                    <div class="info-box p-4 rounded-lg mt-6">
+                        <p class="text-gray-800 font-semibold"><i
+                                class="fas fa-lightbulb text-blue-500 mr-2"></i><strong>Pro Tip:</strong> If your ID
+                            card is worn out or dates are faded, get a renewed one from the admin office before applying
+                            to avoid rejection.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 03 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    03</div>
+                <h2 class="text-3xl font-bold text-gray-900">Sign In Prompt</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 123806.png" class="w-full rounded-xl"
+                        alt="Sign In Message">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-user-lock text-rathinam mt-1.5 mr-3"></i><span><strong>Auth
+                                    Check:</strong> The system checks if you are logged in.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-sign-in-alt text-rathinam mt-1.5 mr-3"></i><span><strong>Action:</strong>
+                                If you see this screen, click <strong>"Sign in"</strong> via the top right corner or the
+                                main link.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 04 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    04</div>
+                <h2 class="text-3xl font-bold text-gray-900">Create Account / Sign In</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 123852.png" class="w-full rounded-xl" alt="Dashboard">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-keyboard text-rathinam mt-1.5 mr-3"></i><span><strong>Enter
+                                    Creds:</strong> Input your username/email and password.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-user-plus text-rathinam mt-1.5 mr-3"></i><span><strong>New Users:</strong>
+                                If you are creating a new account, choose a username that sounds professional (e.g.,
+                                <code>john-doe-dev</code> rather than <code>gamer_boy_99</code>).</span></li>
+                    </ul>
+
+                    <div class="error-box p-4 rounded-lg mt-6">
+                        <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-exclamation-triangle mr-2"></i>Top
+                            Error: "Password is too weak"</h4>
+                        <ul class="list-disc list-inside text-gray-700 text-sm space-y-1 ml-2">
+                            <li>Use at least 15 characters.</li>
+                            <li>Include a mix of uppercase, numbers (1-9), and symbols (!@#$).</li>
+                            <li>Do not use common words like "password" or your username.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 05 -->
+        <div id="security" class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    05</div>
+                <h2 class="text-3xl font-bold text-gray-900">Profile Settings</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 123949.png" class="w-full rounded-xl"
+                        alt="Profile Settings">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-cog text-rathinam mt-1.5 mr-3"></i><span><strong>Navigate:</strong> Click
+                                your profile icon (top right) -> <strong>Settings</strong>.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-shield-alt text-rathinam mt-1.5 mr-3"></i><span><strong>Select:</strong>
+                                In the left sidebar, click <strong>"Password and authentication"</strong>.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-lock text-rathinam mt-1.5 mr-3"></i><span><strong>Goal:</strong> We must
+                                enable Two-Factor Authentication (2FA). This is <span
+                                    class="text-red-600 font-bold">MANDATORY</span> for the student pack.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 06 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    06</div>
+                <h2 class="text-3xl font-bold text-gray-900">Enable 2FA</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124004.png" class="w-full rounded-xl" alt="Enable 2FA">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-toggle-on text-rathinam mt-1.5 mr-3"></i><span><strong>Click:</strong> The
+                                green button "Enable two-factor authentication".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-mobile-alt text-rathinam mt-1.5 mr-3"></i><span><strong>Choose
+                                    Method:</strong> Select <strong>"Set up using an app"</strong> (Recommended). It is
+                                faster and more reliable than SMS.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 07 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    07</div>
+                <h2 class="text-3xl font-bold text-gray-900">Scan QR Code</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124038.png" class="w-full rounded-xl" alt="QR Code">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-download text-rathinam mt-1.5 mr-3"></i><span><strong>Install
+                                    App:</strong> Download <strong>"Microsoft Authenticator"</strong> or "Google
+                                Authenticator" from the Play Store/App Store on your phone.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-plus-circle text-rathinam mt-1.5 mr-3"></i><span><strong>Add
+                                    Account:</strong> Open the app, tap "+" and choose "Scan a QR code".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-qrcode text-rathinam mt-1.5 mr-3"></i><span><strong>Scan:</strong> Point
+                                your phone camera at the square code on your computer screen.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 08 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    08</div>
+                <h2 class="text-3xl font-bold text-gray-900">Verify Code</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124053.png" class="w-full rounded-xl" alt="Verify Code">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-mobile text-rathinam mt-1.5 mr-3"></i><span><strong>Check Phone:</strong>
+                                Your phone app will now show a 6-digit number (e.g. 123 456).</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-keyboard text-rathinam mt-1.5 mr-3"></i><span><strong>Type:</strong> Enter
+                                this code into the box on the website.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-check-circle text-rathinam mt-1.5 mr-3"></i><span><strong>Click:</strong>
+                                Press the "Verify" button immediately (codes change every 30 seconds).</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 09 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    09</div>
+                <h2 class="text-3xl font-bold text-gray-900">Save Recovery Codes</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124257.png" class="w-full rounded-xl"
+                        alt="Recovery Codes (Blurred)">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-save text-rathinam mt-1.5 mr-3"></i><span><strong>Download:</strong> Click
+                                the green "Download" button.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-key text-rathinam mt-1.5 mr-3"></i><span><strong>Purpose:</strong> These
+                                codes are the ONLY way to get into your account if you lose your phone.</span></li>
+                    </ul>
+                    <div class="warning-box p-4 rounded-lg mt-6">
+                        <p class="text-gray-800 font-bold"><i
+                                class="fas fa-exclamation-triangle text-orange-600 mr-2"></i>Critical Warning:</p>
+                        <p class="text-gray-700 text-sm mt-1">Do not skip this. Save the file to your Google Drive or
+                            email it to yourself immediately. Students often get locked out permanently because they
+                            skipped this step.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 10 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    10</div>
+                <h2 class="text-3xl font-bold text-gray-900">2FA Complete</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124342.png" class="w-full rounded-xl"
+                        alt="2FA Validated">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-check-double text-rathinam mt-1.5 mr-3"></i><span><strong>Verification:</strong>
+                                Look for the banner "Two-factor authentication is enabled".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-flag-checkered text-rathinam mt-1.5 mr-3"></i><span><strong>Milestone:</strong>
+                                Your account is now secure and eligible for the Student Pack.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 11 -->
+        <div id="application" class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    11</div>
+                <h2 class="text-3xl font-bold text-gray-900">Return to GitHub Education</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124409.png" class="w-full rounded-xl"
+                        alt="Search Google">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-compass text-rathinam mt-1.5 mr-3"></i><span><strong>Navigate
+                                    Back:</strong> The 2FA process may have taken you to Settings settings. We need to
+                                go back.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-search text-rathinam mt-1.5 mr-3"></i><span><strong>Search:</strong>
+                                Google "GitHub Education" again or go to <a href="https://education.github.com"
+                                    class="text-blue-600 underline">education.github.com</a>.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 12 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    12</div>
+                <h2 class="text-3xl font-bold text-gray-900">Start Application (Again)</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124424.png" class="w-full rounded-xl"
+                        alt="Education Landing">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-mouse-pointer text-rathinam mt-1.5 mr-3"></i><span><strong>Action:</strong>
+                                Click "Join GitHub Education" or "Get the Pack".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-forward text-rathinam mt-1.5 mr-3"></i><span><strong>Automatic:</strong>
+                                Since you are now logged in, it will skip the login screen and take you directly to the
+                                application form.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 13 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    13</div>
+                <h2 class="text-3xl font-bold text-gray-900">Select Role</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124439.png" class="w-full rounded-xl" alt="Select Role">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-user-graduate text-rathinam mt-1.5 mr-3"></i><span><strong>Check:</strong>
+                                Ensure <strong>"Student"</strong> is selected.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-envelope text-rathinam mt-1.5 mr-3"></i><span><strong>Email:</strong> Add
+                                your <code>@rathinam.in</code> email here if you haven't already.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 14 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    14</div>
+                <h2 class="text-3xl font-bold text-gray-900">Fill Application Details</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124458.png" class="w-full rounded-xl"
+                        alt="Application Form">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-university text-rathinam mt-1.5 mr-3"></i><span><strong>School
+                                    Name:</strong> Type "Rathinam". Wait for the dropdown. <strong>CLICK</strong>
+                                "Rathinam College of Arts and Science".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-pen-alt text-rathinam mt-1.5 mr-3"></i><span><strong>Usage Plan:</strong>
+                                You must explain how you will use GitHub.</span></li>
+                    </ul>
+                    <div class="success-box p-4 rounded-lg mt-6">
+                        <p class="text-gray-800 font-bold"><i class="fas fa-pen-fancy text-green-600 mr-2"></i>Copy this
+                            Answer:</p>
+                        <p class="text-gray-700 italic mt-2 bg-white p-3 rounded border border-green-200">"I plan to use
+                            GitHub Developer Pack to host my semester projects and portfolio. I will use Copilot to
+                            learn Python programming and store my lab assignments for my Computer Science degree at
+                            Rathinam College."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 15 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    15</div>
+                <h2 class="text-3xl font-bold text-gray-900">Confirm Participation</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124511.png" class="w-full rounded-xl" alt="Continue">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-check-square text-rathinam mt-1.5 mr-3"></i><span><strong>Review:</strong>
+                                Double check your email and school name.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-arrow-right text-rathinam mt-1.5 mr-3"></i><span><strong>Action:</strong>
+                                Click "Continue".</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 16 -->
+        <div id="verify" class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    16</div>
+                <h2 class="text-3xl font-bold text-gray-900">Choose Proof Type</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124846.png" class="w-full rounded-xl"
+                        alt="Proof Options">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-id-badge text-rathinam mt-1.5 mr-3"></i><span><strong>Proof Type:</strong>
+                                Select <strong>"Dated Student ID"</strong>.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-camera text-rathinam mt-1.5 mr-3"></i><span><strong>Upload
+                                    Method:</strong> Choose <strong>"Take a picture"</strong>. Do NOT upload a file,
+                                live camera is preferred by GitHub.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 17 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    17</div>
+                <h2 class="text-3xl font-bold text-gray-900">Prepare Camera</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124854.png" class="w-full rounded-xl"
+                        alt="Camera Setup">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-video text-rathinam mt-1.5 mr-3"></i><span><strong>Permissions:</strong>
+                                Click "Allow" if the browser asks for camera access.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-sun text-rathinam mt-1.5 mr-3"></i><span><strong>Lighting:</strong> Ensure
+                                you are in a well-lit room. Glare on the ID card is the #1 reason for rejection.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 18 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    18</div>
+                <h2 class="text-3xl font-bold text-gray-900">Take Photo</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124911.png" class="w-full rounded-xl"
+                        alt="Taking Photo (Blurred)">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-crop-alt text-rathinam mt-1.5 mr-3"></i><span><strong>Align:</strong> Hold
+                                the card steady inside the frame.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-camera-retro text-rathinam mt-1.5 mr-3"></i><span><strong>Snap:</strong>
+                                Click "Take a picture".</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 19 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    19</div>
+                <h2 class="text-3xl font-bold text-gray-900">Review Photo</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 124925.png" class="w-full rounded-xl"
+                        alt="Review Photo (Blurred)">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-search-plus text-rathinam mt-1.5 mr-3"></i><span><strong>Audit:</strong>
+                                Can you read the text "Rathinam College"? Can you read the Date?</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-redo text-rathinam mt-1.5 mr-3"></i><span><strong>Fix:</strong> If it's
+                                blurry or dark, click "Retake" immediately.</span></li>
+                    </ul>
+                    <div class="error-box p-4 rounded-lg mt-6">
+                        <h4 class="font-bold text-red-700 mb-2"><i class="fas fa-times-circle mr-2"></i>Common Rejection
+                            Reasons:</h4>
+                        <ul class="list-disc list-inside text-gray-700 text-sm space-y-1 ml-2">
+                            <li>Blurry text.</li>
+                            <li>Date is not visible or expired.</li>
+                            <li>Name on card does not match GitHub name.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 20 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-rathinam text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-purple-200">
+                    20</div>
+                <h2 class="text-3xl font-bold text-gray-900">Submit Application</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 125253.png" class="w-full rounded-xl"
+                        alt="Submit Button">
+                </div>
+                <div class="bg-white rounded-xl p-8 border border-gray-200 shadow-sm">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-paper-plane text-rathinam mt-1.5 mr-3"></i><span><strong>Send:</strong>
+                                Click the green <strong>"Process my application"</strong> button.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-hourglass-half text-rathinam mt-1.5 mr-3"></i><span><strong>Patience:</strong>
+                                It may take 10-20 seconds. Do not close the tab.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 21 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-green-600 text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-green-200">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900">Success Screen</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 125337.png" class="w-full rounded-xl" alt="Success">
+                </div>
+                <div class="bg-green-50 rounded-xl p-8 border border-green-100">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-trophy text-green-600 mt-1.5 mr-3"></i><span><strong>Confirmation:</strong>
+                                "Thanks for submitting!".</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-calendar-check text-green-600 mt-1.5 mr-3"></i><span><strong>Timeline:</strong>
+                                Approvals usually happen within 3-5 days, but can take up to <strong>max 7 working
+                                    days</strong>.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 22 -->
+        <div class="mb-24 last:mb-0 relative group">
+            <div class="absolute left-6 top-16 bottom-0 w-0.5 bg-gray-200 -z-10 group-last:hidden"></div>
+            <div class="flex items-center gap-6 mb-8">
+                <div
+                    class="w-12 h-12 shrink-0 bg-green-600 text-white rounded-xl flex items-center justify-center text-xl font-bold shadow-lg shadow-green-200">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-900">Check Email</h2>
+            </div>
+            <div class="pl-0 md:pl-18">
+                <div
+                    class="bg-white p-2 rounded-2xl shadow-xl border border-gray-100 mb-6 hover:scale-[1.02] transition-transform duration-500">
+                    <img src="Screenshots/Screenshot 2025-12-13 125437.png" class="w-full rounded-xl"
+                        alt="Email Confirmation">
+                </div>
+                <div class="bg-green-50 rounded-xl p-8 border border-green-100">
+                    <ul class="space-y-4 text-lg-plus text-gray-800">
+                        <li class="flex items-start"><i
+                                class="fas fa-inbox text-green-600 mt-1.5 mr-3"></i><span><strong>Inbox:</strong> Watch
+                                for the "Welcome to Global Campus" email.</span></li>
+                        <li class="flex items-start"><i
+                                class="fas fa-rocket text-green-600 mt-1.5 mr-3"></i><span><strong>Launch:</strong> Once
+                                you get the email, all Co-Pilot premium features are active!</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <div class="text-rathinam text-3xl font-black mb-4">RaiseSmart</div>
+            <p class="text-gray-500 max-w-md mx-auto mb-8 uppercase text-xs tracking-widest">A Skill Development
+                Initiative by Rathinam College of Arts & Science</p>
+            <div class="h-px bg-gray-800 mb-8"></div>
+            <p class="text-sm text-gray-600 italic">"The best way to predict the future is to create it."</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
